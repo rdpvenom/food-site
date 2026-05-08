@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Food.site | Fresh Recipes, Cooking Tips & Meal Ideas</title>
+  <meta name="description" content="Food.site shares fresh recipes, healthy meal ideas, cooking guides, and kitchen tips for everyday home cooks." />
+  <meta name="keywords" content="food recipes, healthy meals, easy cooking, kitchen tips, homemade food, meal ideas" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://food.site/" />
+
+  <meta property="og:title" content="Food.site | Fresh Recipes, Cooking Tips & Meal Ideas" />
+  <meta property="og:description" content="Discover easy recipes, smart cooking tips, and delicious meal inspiration." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://food.site/" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1200&q=80" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Google AdSense placeholder (replace with your publisher ID)
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX"
+          crossorigin="anonymous"></script>
+  -->
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html">Food.site</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#recipes">Recipes</a></li>
+          <li><a href="#guides">Guides</a></li>
+          <li><a href="#tips">Tips</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="disclaimer.html">Disclaimer</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1>Simple, Fresh & Tasty Food for Every Day</h1>
+          <p>
+            Welcome to Food.site — your daily source for easy recipes, healthy meals,
+            practical kitchen tips, and beginner-friendly cooking guides.
+            We focus on useful, original content that helps you cook better at home.
+          </p>
+          <a class="btn" href="#recipes">Browse Recipes</a>
+        </div>
+        <img
+          src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1200&q=80"
+          alt="Fresh healthy meal bowl with vegetables"
+          loading="lazy"
+        />
+      </div>
+    </section>
+
+    <section id="recipes" class="section">
+      <div class="container">
+        <h2>Popular Recipe Ideas</h2>
+        <div class="card-grid">
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=900&q=80" alt="Nutritious breakfast bowl with fruits" loading="lazy" />
+            <div class="card-body">
+              <h3>Power Breakfast Bowls</h3>
+              <p>Balanced breakfast ideas with fiber, protein, and healthy fats.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=900&q=80" alt="Grilled chicken with vegetables on plate" loading="lazy" />
+            <div class="card-body">
+              <h3>Quick Lunch Plates</h3>
+              <p>Fast, flavorful lunch meals for busy weekdays and meal prep routines.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=900&q=80" alt="Classic pasta dish with tomato sauce" loading="lazy" />
+            <div class="card-body">
+              <h3>Easy Dinner Pastas</h3>
+              <p>Comforting pasta dinners using simple ingredients and smart prep.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="guides" class="section alt">
+      <div class="container two-col">
+        <div>
+          <h2>Beginner Cooking Guides</h2>
+          <p>
+            Learn essential cooking fundamentals: knife skills, seasoning basics,
+            ingredient substitutions, and heat control. Our guides are written for
+            real kitchens and real schedules.
+          </p>
+          <p>
+            Consistent, high-quality content builds search authority and helps your
+            site perform better over time in Google results.
+          </p>
+        </div>
+        <img
+          src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&w=1200&q=80"
+          alt="Person preparing ingredients in a home kitchen"
+          loading="lazy"
+        />
+      </div>
+    </section>
+
+    <section id="tips" class="section">
+      <div class="container">
+        <h2>Kitchen Tips You Can Use Today</h2>
+        <ul class="tips-list">
+          <li>Prep ingredients first to reduce mistakes and cooking stress.</li>
+          <li>Taste while cooking and adjust salt, acid, and spice gradually.</li>
+          <li>Use seasonal produce for better flavor and lower grocery cost.</li>
+          <li>Publish unique recipe content to stay AdSense and SEO friendly.</li>
+          <li>Keep policy pages visible in header/footer to improve trust signals.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section ads-note">
+      <div class="container">
+        <h2>Sponsored Section</h2>
+        <p>Reserved for responsive ad units without disrupting user experience.</p>
+        <div class="ad-box">Responsive Ad Placeholder</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>© <span id="year"></span> Food.site. All rights reserved.</p>
+      <p>
+        <a href="privacy-policy.html">Privacy Policy</a> |
+        <a href="disclaimer.html">Disclaimer</a>
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"WebSite",
+    "name":"Food.site",
+    "url":"https://food.site/",
+    "potentialAction":{
+      "@type":"SearchAction",
+      "target":"https://food.site/?q={search_term_string}",
+      "query-input":"required name=search_term_string"
+    }
+  }
+  </script>
+</body>
+</html>
